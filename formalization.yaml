@@ -38,12 +38,13 @@ sources:
     id: "https://github.com/skyho0526/sweeping-polynomial/blob/main/PROOF_SKETCH.md"
     type: "original-proof"
     location: "PROOF_SKETCH.md, Theorem and Lemmas 1-5"
-    relationship: formalizes
+    relationship: other
     license: "Apache-2.0"
     author_endorsement: "n/a"
     note: >-
-      The natural-language proof was first presented in this repository (PROOF_SKETCH.md); the
-      Lean proof formalizes it. The authors of the question below were not involved.
+      Original proof: the natural-language proof was first presented in this repository
+      (PROOF_SKETCH.md) and the Lean development formalizes it. The authors of the question
+      below were not involved.
   - title: "Sweeping and shelling sequences of point sets"
     authors:
       - "Jan Kynčl"
