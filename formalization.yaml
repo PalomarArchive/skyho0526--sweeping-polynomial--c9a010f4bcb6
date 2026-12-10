@@ -25,6 +25,25 @@ classification:
   msc2020: ["52C35", "68R05"]
 
 sources:
+  - title: "A polynomial bound for sweeping sequences of planar point sets"
+    authors:
+      - "Ho Kim"
+    contributors:
+      - name: "gpt-6.2-sol (OpenAI language model agent)"
+        role: "wrote the first natural-language proof and acted as referee"
+      - name: "gpt-6.2-astra (OpenAI language model agent)"
+        role: "independently re-derived and checked the proof, and wrote the exposition"
+      - name: "gpt-6.1-terra (OpenAI language model agent)"
+        role: "wrote the Lean 4 development under the submitter's direction"
+    id: "https://github.com/skyho0526/sweeping-polynomial/blob/main/PROOF_SKETCH.md"
+    type: "original-proof"
+    location: "PROOF_SKETCH.md, Theorem and Lemmas 1-5"
+    relationship: formalizes
+    license: "Apache-2.0"
+    author_endorsement: "n/a"
+    note: >-
+      The natural-language proof was first presented in this repository (PROOF_SKETCH.md); the
+      Lean proof formalizes it. The authors of the question below were not involved.
   - title: "Sweeping and shelling sequences of point sets"
     authors:
       - "Jan Kynčl"
@@ -32,7 +51,8 @@ sources:
     id: "https://arxiv.org/abs/2612.07909v1"
     type: "preprint"
     location: "Section 1, end of 'Our results': the question left open"
-    relationship: answers-open-question
+    relationship: background
+    author_endorsement: "not-contacted"
     note: >-
       The preprint (2026-12-04, v1) proves a 2^(O(log^2 n)) upper bound, a lower bound of
       n^2 - n sweeping sequences for every set in general position, and leaves open whether
